@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #302d7d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+    width: 1300px;
+    margin: 40px auto;
+}
+.navbar {
+    height: 60px;
+    background: orange;
+    margin-bottom: 20px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 250px 1fr 280px;
+    gap: 20px;
+}
+
+.left-column,
+.middle-column,
+.right-column {
+    min-height: 900px;
+}
+
+.left-column {
+    background:transparent;
+}
+
+.middle-column {
+    background: transparent;
+}
+
+.right-column {
+    background:transparent;
+}
+.card {
+    background: white;
+    border: 5px solid #3557b8;
+    border-radius: 18px;
+    margin-bottom: 8px;
+    overflow: hidden;
+}
+
+.card-header {
+    background: #1d3c96;
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    font-size: 20px;
+}
+
+.card-content {
+    padding: 20px;
+    min-height: 220px;
+}
+
+.profile-card{
+    height:320px;
+}
+
+.profile-text h1 {
+    color: #6b2fb3;
+}
+
+.about-card{
+    height:220px;
+}
+
+.about-card .card-content{
+    color:#333;
+    line-height:1.5;
+    padding:20px;
+}
+
+.interests-card{
+    height:400px;
+}
+
+.latest-update-card{
+    height:380px;
+}
+
+.friends-card{
+    height:360px;
+}
+
+
+.music-card{
+    height:380px;
+}
+
+.album-cover {
+    width: 110px;
+    border-radius: 8px;
+    display: block;
+    margin: 10px auto;
+}
+.music-player {
+    text-align: center;
+}
+
+.music-info h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.music-info p {
+    margin: 3px 0;
+    color: #555;
+}
+
+.now-playing {
+    font-weight: bold;
+    color: #3557b8;
+    
+    .progress-bar{
+    width:80%;
+    height:8px;
+    background:#d6d6d6;
+    border-radius:10px;
+    margin:15px auto 8px;
+    overflow:hidden;
+}
+
+.progress{
+    width:45%;
+    height:100%;
+    background:#3557b8;
+}
+
+.time{
+    width:80%;
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:#666;
+}
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-top:15px;
+}
+
+.controls button{
+    background:#3557b8;
+    color:white;
+    border:none;
+    border-radius:50%;
+    width:36px;
+    height:36px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.controls button:hover{
+    background:#27448e;
+}
+}
+
+.navbar{
+    background:#f47a20;
+    height:60px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    margin-bottom:20px;
+}
+
+.logo{
+    font-size:34px;
+    font-weight:bold;
+    color:white;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:20px;
+    color:white;
+    font-weight:bold;
+}
+
+.menu li{
+    cursor:pointer;
+}
+
+.navbar input{
+    width:220px;
+    padding:8px 12px;
+    border-radius:20px;
+    border:none;
+}
+.profile-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:30px;
+    padding:25px;
+}
+
+.profile-text{
+    flex:1;
+}
+
+.profile-image{
+    width:280px;
+    height:320px;
+    background:#ddd;
+    border-radius:20px;
+}
+.profile-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.interests-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.interest {
+    padding: 10px;
+}
+
+.interest h3 {
+    margin: 5px 0;
+    color: #1d3c96;
+}
+
+.interest p {
+    margin: 0;
+    line-height: 1.4;
+}
+.friends-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    text-align: center;
+    padding: 15px;
+}
+
+.friend {
+    text-align: center;
+}
+
+.friend img {
+    width: 55px;
+    height: 55px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 2px solid #4f79d6;
+}
+
+.friend-name {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #2b56b5;
+    font-weight: bold;
+}
+.hot-post img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 8px auto;
+}
+.hot-pages a {
+    display: block;
+    color: #2b56a5;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.hot-pages a:hover {
+    text-decoration: underline;
+}
+.latest-update img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 8px;
+}
+.progress-bar{
+    width:85%;
+    height:6px;
+    background:#d6d6d6;
+    border-radius:10px;
+    margin:10px auto;
+}
+
+.progress{
+    width:48%;
+    height:100%;
+    background:#3557b8;
+    border-radius:10px;
+}
+
+.time{
+    width:85%;
+    margin:5px auto;
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:#666;
+}
+.slap-board-card{
+    margin-top:20px;
+}
+
+.comment{
+    display:flex;
+    gap:12px;
+    padding:15px 0;
+    border-bottom:1px solid #d8d8d8;
+}
+
+.comment:last-child{
+    border-bottom:none;
+}
+
+.comment img{
+    width:55px;
+    height:55px;
+    border-radius:8px;
+}
+
+.comment-text{
+    flex:1;
+}
+
+.comment-text h4{
+    margin:0;
+    color:#3557b8;
+    font-size:16px;
+}
+
+.comment-text p{
+    margin:5px 0;
+}
+
+.comment-text span{
+    font-size:12px;
+    color:#777;
+}
